@@ -1,0 +1,7 @@
+Two popular open-source IDS/IPS tools are:
+
+1. Snort – Network-based IDS/IPS developed by Cisco. It detects suspicious network traffic using rules.
+
+2. Suricata – High-performance IDS/IPS that supports multi-threading and deep packet inspection.
+
+My recommendation: Learn Suricata first, then Snort. Both are valuable for a SOC Analyst.
