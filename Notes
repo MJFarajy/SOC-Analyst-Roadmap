@@ -5,3 +5,11 @@ Two popular open-source IDS/IPS tools are:
 2. Suricata – High-performance IDS/IPS that supports multi-threading and deep packet inspection.
 
 My recommendation: Learn Suricata first, then Snort. Both are valuable for a SOC Analyst.
+----------------------------------------------------------------------------------------------------------------------------------------
+Two popular open-source Web Application Firewall (WAF) solutions are:
+
+1. ModSecurity – An open-source WAF that works with web servers such as Apache and Nginx. It supports the OWASP Core Rule Set (CRS).
+
+2. Coraza – A modern, open-source WAF compatible with the SecLang rule language and OWASP CRS.
+
+My recommendation: Start with ModSecurity because it's a well-established WAF and useful for learning web application security.
